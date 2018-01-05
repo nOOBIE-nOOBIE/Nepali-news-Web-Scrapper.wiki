@@ -19,4 +19,4 @@
 It will create a folder name blog and create a csv file name blogdata.csv and the scraped news articles will be inside the csv file
 
 
-![Online Khabr](https://ibb.co/kMd7HG)
+<a href="https://ibb.co/kMd7HG"><img src="https://preview.ibb.co/eJzsjw/git.png" alt="git" border="0" /></a>
