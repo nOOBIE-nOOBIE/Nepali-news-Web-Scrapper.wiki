@@ -13,7 +13,7 @@
 [https://www.onlinekhabar.com](https://www.onlinekhabar.com)
 
 
-     Please note that you might need to make some changes to the scraper 
+Please note that you might need to make some changes to the scraper 
 if in future the interface of the onlinekhabar.com is 
 changed.( the scraping is totally based on CSS)
 
