@@ -13,7 +13,9 @@
 [https://www.onlinekhabar.com](https://www.onlinekhabar.com)
 
 
-     Please note that you might need to make some changes to the scraper if in future the interface of the onlinekhabar.com is changed.( the scraping is totally based on CSS)
+     Please note that you might need to make some changes to the scraper 
+if in future the interface of the onlinekhabar.com is 
+changed.( the scraping is totally based on CSS)
 
 ### Guides to use the scrapper
  1. clone this repository to your computer
